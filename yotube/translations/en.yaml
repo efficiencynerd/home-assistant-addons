@@ -1,0 +1,35 @@
+configuration:
+  yoto_client_id:
+    name: Yoto Client ID
+    description: >-
+      Client ID of your app on dashboard.yoto.dev (see the add-on's Documentation tab).
+  icon_source:
+    name: Song icons
+    description: >-
+      album_art makes each song's icon from its album art; library picks one from Yoto's
+      icon library.
+  sync_cron:
+    name: Sync schedule
+    description: >-
+      When playlists sync on their own, in cron syntax and Home Assistant's time zone.
+      "0 12 * * *" is every day at noon.
+  allowed_hosts:
+    name: Extra host names
+    description: >-
+      Only if you open Yotube under a name other than an IP address or a .local name,
+      comma-separated.
+  anthropic_api_key:
+    name: Anthropic API key
+    description: Optional. Lets Claude pick library icons. Not used for album-art icons.
+  log_level:
+    name: Log level
+  public_url:
+    name: Public URL
+    description: Optional. The address you open Yotube with.
+  yoto_redirect_uri:
+    name: Yoto callback URL
+    description: >-
+      Advanced. Leave empty to use http://localhost:8080/auth/callback, which is what
+      the Documentation tells you to register at Yoto.
+network:
+  8080/tcp: Yotube web interface

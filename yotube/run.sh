@@ -7,6 +7,9 @@ if [ -f "$OPTIONS" ]; then
   eval "$(python /usr/local/lib/options_env.py "$OPTIONS")"
 fi
 export DATA_DIR=/data PORT=8080 HOME=/home/yotube
+# Yoto only accepts http callbacks on localhost: the login ends on a page that does not
+# load, and Yotube's Settings page asks for that page's address to finish connecting.
+export YOTO_REDIRECT_URI="${YOTO_REDIRECT_URI:-http://localhost:8080/auth/callback}"
 # Home Assistant sets TZ for every add-on; keep the image default only if it did not.
 export TZ="${TZ:-UTC}"
 

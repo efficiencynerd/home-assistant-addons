@@ -1,7 +1,7 @@
 name: Yotube
 # Bump this to release an update: it is also the tag of the Yotube image the
 # add-on is built from (ghcr.io/efficiencynerd/yotube:<version>).
-version: "0.2.0"
+version: "0.3.0"
 slug: yotube
 description: Turn YouTube Music playlists into Yoto playlists and keep them in sync
 url: https://github.com/efficiencynerd/yotube
@@ -19,7 +19,6 @@ map:
   - share:ro
 options:
   yoto_client_id: ""
-  public_url: "http://homeassistant.local:8080"
   icon_source: album_art
   sync_cron: "0 12 * * *"
   allowed_hosts: ""
@@ -27,7 +26,8 @@ options:
   log_level: INFO
 schema:
   yoto_client_id: str
-  public_url: url
+  public_url: url?
+  yoto_redirect_uri: url?
   icon_source: list(album_art|library)
   sync_cron: str
   allowed_hosts: str?

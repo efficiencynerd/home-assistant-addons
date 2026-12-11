@@ -1,6 +1,6 @@
 # Home Assistant passes the add-on version from config.yaml as BUILD_VERSION,
 # so the add-on always wraps the Yotube release with the same version number.
-ARG BUILD_VERSION=0.2.0
+ARG BUILD_VERSION=0.3.0
 FROM ghcr.io/efficiencynerd/yotube:${BUILD_VERSION}
 
 USER root

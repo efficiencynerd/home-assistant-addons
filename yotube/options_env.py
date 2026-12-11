@@ -7,6 +7,7 @@ import sys
 ENV_NAMES = {
     "yoto_client_id": "YOTO_CLIENT_ID",
     "public_url": "PUBLIC_URL",
+    "yoto_redirect_uri": "YOTO_REDIRECT_URI",
     "icon_source": "ICON_SOURCE",
     "sync_cron": "SYNC_CRON",
     "allowed_hosts": "ALLOWED_HOSTS",
